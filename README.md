@@ -1,6 +1,5 @@
 <p align="center">
-  <img src="./panda-cover-1000.png" width="360" alt="Panda mascot in a forest-green jacket above the Persian word for Panda">
-  <BR>
+  <img src="./PandaCover.jpg" width="450">  <BR>
   ( This version is experimental and is currently under development )
 </p>
 
