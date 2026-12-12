@@ -5,7 +5,7 @@
 
 # Panda · Telegram VPN subscription bot
 
-**English** · [فارسی](./readme-fa.md)
+**English** · [فارسی](./README-FA.md)
 
 Panda lets you run a VPN subscription shop on Telegram using your own server or hosting account. Customers choose a plan, pay, and receive a connection link or QR code in the chat. When it’s time to renew, they can come back to the same bot.
 
